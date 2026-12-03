@@ -1,0 +1,11 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.venv/
+data/
+.env
+.DS_Store
+logs/
+.screenshots/
+backup-v0.01-filelist.json

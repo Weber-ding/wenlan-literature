@@ -1,0 +1,18 @@
+services:
+  wenlan:
+    build: .
+    container_name: wenlan
+    ports:
+      - "8000:8000"
+    environment:
+      APP_SECRET: ${APP_SECRET:-please-change-me}
+      DATA_DIR: /data
+      STATIC_DIR: /app/static
+      AI_BASE_URL: ${AI_BASE_URL:-}
+      AI_API_KEY: ${AI_API_KEY:-}
+      AI_MODEL: ${AI_MODEL:-}
+      MAX_UPLOAD_MB: ${MAX_UPLOAD_MB:-50}
+      TOKEN_EXPIRE_DAYS: ${TOKEN_EXPIRE_DAYS:-7}
+    volumes:
+      - ./data:/data
+    restart: unless-stopped
